@@ -1,0 +1,46 @@
+body {
+    background: #eef1f5;
+    font-family: Arial, sans-serif;
+}
+
+.center {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+table {
+    width: 80%;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.2);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+table th {
+    background: #0066ff;
+    color: white;
+    padding: 12px;
+    font-size: 18px;
+}
+
+table td {
+    padding: 10px;
+    border: 1px solid #dd0b0b;
+    text-align: center;
+}
+
+table tr:hover {
+    background: #f2f6ff;
+    transition: 0.3s;
+}
+
+#buscador {
+    margin-top: 20px;
+    width: 40%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #999;
+    font-size: 16px;
+}
