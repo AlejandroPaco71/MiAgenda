@@ -31,5 +31,5 @@
 	<script src="js/inde.js"></script>
 
 </body>
-<footer><h3>Derechos reservados|| By: Alejandro Tomas Paco Mamani</h3></footer>
+<footer><h3>Derechos reservados|| By: Alejandro T. Paco M.</h3></footer>
 </html>
